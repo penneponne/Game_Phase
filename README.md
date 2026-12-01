@@ -123,10 +123,6 @@ rshogi gensfen → teacher.bin
                     └→ tatara progress-kpabs-train (⚠ GP 分割前のデータを使うこと)
 ```
 
-## ライセンス
-
-[LICENSE.txt](LICENSE.txt)
-
 ## 参考文献
 
 水無瀬香澄ほか. "Ryfamate アピール文書." *第31回世界コンピュータ将棋選手権*, コンピュータ将棋協会, 2021, www.apply.computer-shogi.org/wcsc31/appeal/Ryfamate/wcsc31_ryfamate_20210517.pdf.
